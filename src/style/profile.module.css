@@ -1,0 +1,242 @@
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo+Black&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gidole&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lilita+One&family=Lora:ital,wght@0,400..700;1,400..700&family=Merienda:wght@300..900&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Varela+Round&family=Vidaloka&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Archivo+Black&family=Comic+Relief:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gidole&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lilita+One&family=Lora:ital,wght@0,400..700;1,400..700&family=Merienda:wght@300..900&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Varela+Round&family=Vidaloka&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Amaranth:ital,wght@0,400;0,700;1,400;1,700&family=Archivo+Black&family=Comic+Relief:wght@400;700&family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Gidole&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Lilita+One&family=Lora:ital,wght@0,400..700;1,400..700&family=Merienda:wght@300..900&family=Merriweather+Sans:ital,wght@0,300..800;1,300..800&family=Noto+Serif:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100..900;1,100..900&family=Rowdies:wght@300;400;700&family=Sour+Gummy:ital,wght@0,100..900;1,100..900&family=Varela+Round&family=Vidaloka&family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+.container {
+    /* background: #121212;  */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+     height: 85vh;
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  .card {
+    background: #1f1f1f;
+    display: flex;
+    border-radius: 20px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.4);
+    overflow: hidden;
+    max-width: 800px;
+    width: 100%;
+    color: #fff;
+  }
+  
+  .left {
+    background: #1f1f1f;
+    padding: 2rem;
+    text-align: center;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .profileImg {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #00f;
+    padding: 4px;
+    margin-bottom: 1rem;
+  }
+
+  .role {
+    font-size: 0.9rem;
+    color: #ccc;
+  }
+  
+  .right {
+    padding: 2rem;
+    width: 60%;
+  }
+  
+  .heading {
+    color: #00aaff;
+    margin-bottom: 1rem;
+    font-family: "Abril Fatface", serif;
+
+    font-size: 21px;
+  }
+  
+
+  .socialIcons a {
+    margin-right: 10px;
+    font-size: 20px;
+    color: #00aaff;
+    text-decoration: none;
+    
+  }
+  
+  .footer {
+    font-size: 0.9rem;
+    color: #aaa;
+  }
+  
+  .footer span {
+    color: #fff;
+    font-weight: bold;
+  }
+
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .form label {
+    display: flex;
+    flex-direction: column;
+    font-size: 0.9rem;
+    color: #ccc;
+    font-family:'Times New Roman', Times, serif;
+    
+  }
+  
+  .form input {
+    margin-top: 0.3rem;
+    padding: 0.4rem;
+    border-radius: 6px;
+    border: 1px solid #444;
+    background-color: #2c2c2c;
+    color: #fff;
+  }
+
+.iconBtn {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  z-index: 1000;
+}
+
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: -300px; 
+  width: 300px;
+  height: 100vh;
+  background-color:gray;
+  box-shadow: -2px 0 8px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  transition: right 0.3s ease;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background-color: rgba(255, 255, 255, 0.2); 
+  backdrop-filter: blur(10px) brightness(0.9);
+  -webkit-backdrop-filter: blur(10px) brightness(0.9);
+}
+
+
+.open {
+  right: 0;
+}
+
+.closeBtn {
+  align-self: flex-end;
+  font-size: 24px;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+.selectContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.selectContainer select {
+  padding: 8px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+}
+
+
+.Sidebar_Icon{
+margin: 10px;
+
+}
+
+
+.button_icon{
+  text-align: end;
+  font-size: 21px;
+  width: 10px ;
+}
+.bg_changer select {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  outline: none;
+  background-color: #fff;
+  color: #333;
+  width: 100%;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: border-color 0.3s ease;
+  font-family: "Abril Fatface", serif;
+}
+
+.bg_changer select:hover {
+  border-color: #888;
+}
+
+.bg_changer select:focus {
+  border-color: #007bff;
+}
+.Icon_cont {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top:420px;
+  height: 100px;
+  border-radius:15px;
+  gap: 20px;
+  background-color: #000000;
+}
+
+.Icon_cont svg {
+
+  /* width: 32px;
+  height: 32px; */
+  color: #fff5f5;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.3s ease;
+}
+
+
+.Icon_cont svg:hover {
+  transform: scale(1.1);
+  color: #0077ff; 
+}
+.Icon_cont svg:nth-child(1):hover {
+  color: #E1306C; 
+}
+
+.Icon_cont svg:nth-child(2):hover {
+  color: #0077B5; 
+}
+
+.Icon_cont svg:nth-child(3):hover {
+  color: #333; 
+}
+
+.Icon_cont svg:nth-child(4):hover {
+  color: #1877F2;
+}
+
+
+
+
